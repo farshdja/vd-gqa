@@ -1,12 +1,154 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VD-GQA | Groundwater quality across wells and years</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"></head><body>
-<header><img src="logo.png" alt=""><strong>VD-GQA</strong><a href="guide.html">User guide</a></header><main><div class="hero"><div><small>Variability and Dependence Informed Groundwater Quality Assessment</small><h1>Groundwater quality across wells and years</h1><p>Explore how groundwater chemistry varies within a well, how indicators change together, and where those differences matter across a monitoring network.</p><nav class="actions"><a class="primary" href="downloads.html">Application &amp; materials</a><a href="Practice_inputs.zip" download>Try the synthetic dataset</a></nav></div><figure><a href="desktop.png"><img src="desktop.png" width="1040" height="720" alt="VD-GQA desktop showing its seven module tabs and the Workbook menu for selecting observation fields and units"></a><figcaption>VD-GQA desktop · Select the image to inspect the menus.</figcaption></figure></div>
-<section><div class="narrow"><h2>What an average can hide</h2><p>Two wells can have the same average chemistry over twenty years. One may stay close to its average each year, while the other moves between low and high concentrations. If two indicators also rise together in the same years, their combined contribution to an index can vary more than independent calculations suggest. A map built from one average per well cannot recover those relationships from the averages alone.</p><p>VD-GQA uses repeated measurements to retain information about annual variation and relationships among indicators. It distinguishes a well with variable chemistry from a location where the regional mean is difficult to predict. Those findings can lead to different monitoring decisions, such as sampling a well more frequently or improving geographic coverage.</p></div></section>
-<section><h2>What you can do with VD-GQA</h2><div class="features">
-<article><h3><img src="Clustering.png" alt="">Group comparable wells</h3><p>Find wells with similar chemical profiles. The comparison considers their usual concentrations, their variation over time and which indicators move together.</p></article>
-<article><h3><img src="Weights_and_WQI.png" alt="">Choose indicator weights</h3><p>Estimate which indicators distinguish wells and which carry overlapping information. Use a common set of weights, estimate weights within groups, or enter your own.</p></article>
-<article><h3><img src="Workbook.png" alt="">Calculate a water quality index</h3><p>Combine measurements relative to your reference values. Inspect the expected index and its annual spread, including the contribution from relationships among indicators.</p></article>
-<article><h3><img src="Spatial.png" alt="">Assess quality across space and time</h3><p>Estimate how regional quality changes over time, map its historical mean, and assess uncertainty at locations between wells. Withheld observations help evaluate the predictions.</p></article>
-</div></section>
-<section><div class="narrow"><h2>Documentation and releases</h2><p>VD-GQA is an initial research prototype. The accompanying manuscript has been submitted for peer review. The <a href="VDGQA_Supplementary_Guide.pdf">supplementary guide</a> explains the methods, equations and interpretation of each output. The <a href="downloads.html">application and materials page</a> lists release availability and practice files.</p>
-<h3>Requirements and first use</h3><p>The packaged application targets 64-bit Windows. Prepare a validated Excel workbook with annual measurements and well IDs. For spatial analysis, supply station coordinates, a polygon boundary and the appropriate local GIS tools. Open the workbook, check the field assignments, choose your analyses, and select a folder for the results. The desktop processes the data locally.</p>
-<h3>Release verification</h3><p>The practice case supports repeatable checks using fictional data. Planned public release checks include testing the packaged application on a clean Windows account, verifying publisher identity and publishing a checksum for the final download.</p></div></section></main><footer>VD-GQA · Source code inquiries may be directed to the corresponding author of the accompanying manuscript.</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VD-GQA | Groundwater quality across wells and years</title>
+  <link rel="icon" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" alt="">
+    <strong>VD-GQA</strong>
+    <a href="guide.html">User guide</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <small>Variability and Dependence Informed Groundwater Quality Assessment</small>
+        <h1>Groundwater quality across wells and years</h1>
+        <p>
+          Explore how groundwater chemistry varies within a well, how indicators
+          change together, and where those differences matter across a monitoring
+          network.
+        </p>
+
+        <nav class="actions" aria-label="Application and practice data">
+          <a class="primary" href="downloads.html">Application &amp; materials</a>
+          <a href="Practice_inputs.zip" download>Try the synthetic dataset</a>
+        </nav>
+      </div>
+
+      <figure>
+        <a href="desktop.png">
+          <img
+            src="desktop.png"
+            width="1040"
+            height="720"
+            alt="VD-GQA desktop showing seven module tabs and the Workbook menu for selecting observation fields and units"
+          >
+        </a>
+        <figcaption>VD-GQA desktop · Select the image to inspect the menus.</figcaption>
+      </figure>
+    </div>
+
+    <section>
+      <div class="narrow">
+        <h2>What an average can hide</h2>
+        <p>
+          Two wells can have the same average chemistry over twenty years.
+          One may stay close to its average each year, while the other moves
+          between low and high concentrations. If two indicators also rise
+          together in the same years, their combined contribution to an index
+          can vary more than independent calculations suggest. A map built from
+          one average per well cannot recover those relationships from the
+          averages alone.
+        </p>
+        <p>
+          VD-GQA uses repeated measurements to retain information about annual
+          variation and relationships among indicators. It distinguishes a well
+          with variable chemistry from a location where the historical mean is
+          difficult to predict. Those findings can lead to different monitoring
+          decisions, such as sampling a well more frequently or improving
+          geographic coverage.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>What you can do with VD-GQA</h2>
+
+      <div class="features">
+        <article>
+          <h3><img src="Clustering.png" alt="">Group comparable wells</h3>
+          <p>
+            Find wells with similar chemical profiles. The comparison considers
+            their usual concentrations, their variation over time and which
+            indicators move together.
+          </p>
+        </article>
+
+        <article>
+          <h3><img src="Weights_and_WQI.png" alt="">Choose indicator weights</h3>
+          <p>
+            Estimate which indicators distinguish wells and which carry
+            overlapping information. Use a common set of weights, estimate
+            weights within groups, or enter your own.
+          </p>
+        </article>
+
+        <article>
+          <h3><img src="Workbook.png" alt="">Calculate a water quality index</h3>
+          <p>
+            Combine measurements relative to your reference values. Inspect
+            the expected index and its annual spread, including the contribution
+            from relationships among indicators.
+          </p>
+        </article>
+
+        <article>
+          <h3><img src="Spatial.png" alt="">Assess quality across space and time</h3>
+          <p>
+            Estimate how regional quality changes over time, map its historical
+            mean, and assess uncertainty at locations between wells. Withheld
+            observations help evaluate the predictions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="narrow">
+        <h2>Documentation and releases</h2>
+        <p>
+          VD-GQA is available as a research preview. The accompanying manuscript
+          has been submitted for peer review. The
+          <a href="https://github.com/farshdja/vd-gqa/releases/download/v0.8.0-rc2/VDGQA_Supplementary_Guide.pdf">supplementary guide (PDF)</a>
+          explains the methods, equations and interpretation of each output.
+          Visit the <a href="downloads.html">application and materials page</a>
+          for the Windows application, practice dataset and workbook template.
+        </p>
+
+        <h3>Requirements and first use</h3>
+        <p>
+          The packaged application runs on 64-bit Windows. Prepare a validated
+          Excel workbook with annual measurements and well IDs. For spatial
+          analysis, supply station coordinates, a polygon boundary and the
+          appropriate local GIS tools. Open the workbook, check the field
+          assignments, choose your analyses, and select a folder for the
+          results. The application processes the data locally.
+        </p>
+
+        <h3>Release verification</h3>
+        <p>
+          VD-GQA v0.8.0-rc2 is an unsigned Windows research preview.
+          The <a href="https://github.com/farshdja/vd-gqa/releases/tag/v0.8.0-rc2">release page</a>
+          provides a SHA-256 checksum for verifying the downloaded Windows ZIP.
+          To check the installation, run the supplied practice dataset. The
+          default workflow processes 480 generated annual records from 24
+          fictional wells and produces two maps showing the historical mean
+          water quality index and the uncertainty in that mean.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    VD-GQA · Source code inquiries may be directed to the corresponding
+    author of the accompanying manuscript.
+  </footer>
+</body>
+</html>
