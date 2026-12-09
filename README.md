@@ -1,7 +1,7 @@
 # VD-GQA
 Variability and Dependence Informed Groundwater Quality Assessment
 
-[Project homepage](https://raminnahmadi1998.github.io/vd-gqa/) · [Windows releases](https://github.com/raminnahmadi1998/vd-gqa/releases) · [Supplementary guide](docs/VDGQA_Supplementary_Guide.pdf)
+[Project homepage](https://farshdja.github.io/vd-gqa/) · [Windows releases](https://github.com/raminnahmadi1998/vd-gqa/releases) · [Supplementary guide](docs/VDGQA_Supplementary_Guide.pdf)
 
 ![VD-GQA desktop menus](docs/desktop.png)
 
